@@ -7,4 +7,4 @@
   * bringing a Laptop with them should be in the announcement
   * maybe we can bring 1-2 Laptops with us as reserve, but that should not be mentioned
 * have a squid setup - we will prepare a machine in Nuremberg before we leave for The Hague
-* reveal.js for a consistent presentation style ( \url{http://lab.hakim.se/reveal-js/#/} ) as we will re-use the same presentation for the packaging workshop in the week right after the conference
+* [reveal.js](http://lab.hakim.se/reveal-js/#/) for a consistent presentation style as we will re-use the same presentation for the packaging workshop in the week right after the conference
